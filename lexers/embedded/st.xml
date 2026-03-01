@@ -3,7 +3,7 @@
     <name>IEC 61131-3 Structured Text</name>
     <alias>st</alias>
     <alias>iecst</alias>
-    <alias>strucredtext</alias>
+    <alias>structredtext</alias>
     <alias>twincat</alias>
     <alias>exst</alias>
     <filename>*.st</filename>
@@ -24,7 +24,7 @@
 
   </config>
   <rules>
-    <state name ="root">
+    <state name="root">
       <rule pattern="\s+">
         <token type="Text"/>
       </rule>
