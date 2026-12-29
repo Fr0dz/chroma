@@ -390,6 +390,7 @@
   {"type":"LiteralNumberInteger","value":"3"},
   {"type":"Punctuation","value":");"},
   {"type":"Text","value":"\n"},
+  {"type":"CommentSingle","value":"// final comment without trailing newline (CDATA end)"},
   {"type":"CommentPreproc","value":"]]\u003e"},
   {"type":"NameTag","value":"\u003c/ST\u003e"},
   {"type":"Text","value":"\n\t\t"},

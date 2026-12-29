@@ -492,6 +492,9 @@ PROGRAM EdgeCasesTest
     (* Escaped strings *)
     EscapedQuote : STRING := "He said ""Hello""";
     NewlineString : STRING := 'Line1$NLine2';
+    UnicodeIdentifier : DINT; (* real-world TwinCAT allows umlauts *)
+    nAnzahlübergänge : DINT := 0;
+    Änderung : BOOL := TRUE;
 
   END_VAR
 END_PROGRAM

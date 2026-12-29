@@ -4295,6 +4295,7 @@ var embeddedLexers = []struct {
 			"*.TcGVL",
 			"*.TcIO",
 			"*.TcTTO",
+			"*.TcTLEO",
 		},
 		MimeTypes: []string{
 			"text/x-twincat",

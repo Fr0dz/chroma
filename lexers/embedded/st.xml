@@ -20,7 +20,7 @@
       <rule pattern="\s+">
         <token type="Text"/>
       </rule>
-      <rule pattern="//.*?\n">
+      <rule pattern="//[^\n]*\n?">
         <token type="CommentSingle"/>
       </rule>
       <rule pattern="\(\*">
@@ -123,7 +123,7 @@
       <rule pattern="\d+">
         <token type="LiteralNumberInteger"/>
       </rule>
-      <rule pattern="[a-zA-Z_][a-zA-Z0-9_]*">
+      <rule pattern="[\p{L}_][\p{L}\p{N}_]*">
         <token type="Name"/>
       </rule>
     </state>

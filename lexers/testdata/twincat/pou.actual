@@ -51,7 +51,7 @@ END_REPEAT
    comment (* nested *) still a comment *)
 // Line comment
 nCounter := ABS(-1) + MOD(7, 3);
-]]></ST>
+// final comment without trailing newline (CDATA end)]]></ST>
 		</Implementation>
 	</POU>
 </TcPlcObject>

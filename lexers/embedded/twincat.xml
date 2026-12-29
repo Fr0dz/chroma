@@ -7,6 +7,7 @@
     <filename>*.TcGVL</filename>
     <filename>*.TcIO</filename>
     <filename>*.TcTTO</filename>
+    <filename>*.TcTLEO</filename>
     <mime_type>text/x-twincat</mime_type>
     <mime_type>application/x-twincat</mime_type>
     <dot_all>true</dot_all>
