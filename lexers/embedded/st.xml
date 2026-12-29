@@ -81,14 +81,15 @@
       <rule pattern="(AT|SUPER|THIS|IF|THEN|ELSIF|ELSE|END_IF|CASE|OF|END_CASE|FOR|TO|BY|DO|END_FOR|WHILE|END_WHILE|REPEAT|UNTIL|END_REPEAT|EXIT|CONTINUE|RETURN|INITIAL_STEP|END_STEP|END_TRANSITION|STEP|TRANSITION|FROM|ST)\b">
         <token type="Keyword"/>
       </rule>
-      <rule pattern="[()\[\],;:]">
-        <token type="Punctuation"/>
-      </rule>
       <rule pattern="(AND|AND_THEN|ABS|ACOS|ADD|ADR|ANDN|ASIN|ATAN|BITADR|CAL|CALC|CALCN|CATCH|COS|DIV|EQ|EXP|EXPT|FINALLY|GE|GT|INDEXOF|JMP|JMPC|JMPCN|LD|LDN|LE|LN|LOWER_BOUND|LOG|LIMIT|MAX|MIN|MOD|MOVE|MUL|MUX|NE|NOT|OR|OR_ELSE|ORN|R|RET|RETC|RETCN|ROL|ROR|S|SEL|SHL|SHR|SIN|SIZEOF|SQRT|STN|SUB|TAN|TRUNC|TRY|UPPER_BOUND|XOR|XORN|XSIZEOF)\b">
         <token type="OperatorWord"/>
       </rule>
+      <!-- := must be matched before punctuation claims the ':' -->
       <rule pattern="(:=|REF=|=|&lt;&gt;|&lt;=|&gt;=|&lt;|&gt;|\*\*|\+|-|\*|/|\.\.|\^|\.)">
         <token type="Operator"/>
+      </rule>
+      <rule pattern="[()\[\],;:]">
+        <token type="Punctuation"/>
       </rule>
       <rule pattern="(TRUE|FALSE)\b">
         <token type="KeywordConstant"/>
@@ -117,7 +118,7 @@
       <rule pattern="\d+\.\d+">
         <token type="LiteralNumberFloat"/>
       </rule>
-      <rule pattern="\d+\.">
+      <rule pattern="\d+\.(?!\.)">
         <token type="LiteralNumberFloat"/>
       </rule>
       <rule pattern="\d+">
